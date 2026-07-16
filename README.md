@@ -214,7 +214,7 @@ AI-Clinic-Appointment-Assistant
 1. Clone the repository
 
 ```
-git clone https://github.com/yourusername/AI-Clinic-Appointment-Assistant.git
+git clone https://github.com/SharanRamkumar/Shayna---The-AI-voice-assistant-for-clinic.git
 ```
 
 2. Import the workflow into n8n.
